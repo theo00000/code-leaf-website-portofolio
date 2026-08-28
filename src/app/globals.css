@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* ===== BRAND ===== */
+  --primary: #5ea22c;
+  --primary-dark: #348832;
+  --primary-light: #7fba45;
+
+  --secondary: #fbc10f;
+  --secondary-dark: #e5b819;
+  --secondary-light: #ffd95a;
+
+  /* ===== BACKGROUND ===== */
+  --background: #f8f9f4;
+  --surface: #ffffff;
+  --surface-green: #eef5e8;
+  --surface-yellow: #fff8d9;
+
+  /* ===== TEXT ===== */
+  --foreground: #21333a;
+  --text-primary: #21333a;
+  --text-secondary: #526269;
+  --text-muted: #849096;
+  --text-light: #ffffff;
+
+  /* ===== BORDER ===== */
+  --border: #dce3d8;
+  --border-dark: #b9c8b4;
+
+  /* ===== SEMANTIC ===== */
+  --success: #3f8f45;
+  --warning: #e5b819;
+  --error: #d9534f;
+  --info: #4c8bb5;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-jakarta-sans);
+  --font-mono: var(--font-jakarta-mono);
+  --font-sora: var(--font-sora);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-jakarta-sans), sans-serif;
 }
