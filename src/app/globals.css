@@ -135,7 +135,6 @@
 }
 
 @theme {
-  /* Hapus breakpoint bawaan Tailwind supaya cuma ada tiga tier */
   --breakpoint-*: initial;
   --breakpoint-tablet: 48rem;
   /* 768px */

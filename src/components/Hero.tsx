@@ -1,10 +1,13 @@
-const CHIPS = ['Aplikasi mobile', 'Sistem ERP', 'IoT', 'Machine learning', 'Website'];
+import { waLink } from '../lib/site';
 
-const WHATSAPP = 'https://wa.me/62XXXXXXXXXXX';
+const CHIPS = ['Aplikasi mobile', 'Sistem ERP', 'IoT', 'Machine learning'];
 
 export function Hero() {
   return (
-    <section id="atas" className="surface-dark py-20 tablet:py-28 desktop:py-32">
+    <section
+      id="atas"
+      className="surface-dark pt-32 pb-20 tablet:pt-40 tablet:pb-28 desktop:pt-44 desktop:pb-32"
+    >
       <div className="container-page">
         <div className="grid-page">
           <div className="enter col-span-4 tablet:col-span-8 desktop:col-span-10 desktop:col-start-2 text-center">
@@ -28,7 +31,7 @@ export function Hero() {
             <div className="mt-10">
               <a
                 className="btn btn-invert"
-                href={WHATSAPP}
+                href={waLink('Halo Code Leaf, saya mau konsultasi soal kebutuhan sistem.')}
                 target="_blank"
                 rel="noopener noreferrer"
               >

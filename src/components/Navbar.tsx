@@ -46,8 +46,8 @@ const MENU: MenuItem[] = [
       },
     ],
   },
-  { label: 'Tentang kami', href: '/tentang' },
-  { label: 'Blog', href: '/blog' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'About', href: '/about' },
 ];
 
 const CTA = { label: 'Konsultasi gratis', href: '/kontak' };
